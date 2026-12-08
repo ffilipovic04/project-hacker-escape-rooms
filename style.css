@@ -335,12 +335,17 @@ img {
     background: #ffffff;
     border-radius: 8px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
     overflow: hidden; /* Bildens hörn blir rundade (border-radius) */
     text-align: left;
     flex: 0 0 85%;
     scroll-snap-align: start; /* Kortets startkant snäpper fast i skärmkanten */
     display: flex;
     flex-direction: column;
+}
+/* Ökar kortets skugga när muspekaren är över kortet */
+.challenge-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
 .challenge-img {
