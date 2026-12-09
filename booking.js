@@ -24,6 +24,10 @@
             <input id="booking-email" name="email" type="email"
                    autocomplete="email" required>
 
+            <label for="booking-phone">Phone number</label>
+            <input id="booking-phone" name="phone" type="tel"
+                    autocomplete="tel" required>
+
             <label for="booking-time">Time</label>
             <select id="booking-time" name="time" required></select>
 
@@ -37,6 +41,7 @@
 
     const nameInput = step2.querySelector('#booking-name');
     const emailInput = step2.querySelector('#booking-email');
+    const phoneInput = step2.querySelector('#booking-phone');
     const timeSelect = step2.querySelector('#booking-time');
     const participantsSelect = step2.querySelector('#booking-participants');
 
@@ -213,6 +218,7 @@
             date: dateInput.value,
             name,
             email: emailInput.value.trim(),
+            phone: phoneInput.value.trim(),
             time: timeSelect.value,
             participants: Number(participantsSelect.value)
         };
