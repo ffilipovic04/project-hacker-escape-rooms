@@ -973,3 +973,10 @@ img {
 #booking-modal #booking-form > section > p {
     margin: 0;
 }
+/*Visar fyra challenge-kort per rad på bredare skärmar*/
+@media (min-width: 1600px) {
+    .challenge-card {
+        flex: 0 1 calc(25% - 22.5px);
+    }
+
+}
