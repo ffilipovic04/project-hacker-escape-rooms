@@ -1,7 +1,7 @@
 /* Sektion 1: CSS Variabler (ROOT) - Central*/
 :root {
     /* Exakta färger från style guide */
-    --color-dark-blue: #011827; /* Bakgrund för header, story & footer*/
+    --color-dark-blue: #021928; /* Ändrat mörkblå färgen 011827 till 021928*/
     --color-mid-blue: #36769D; /* Mellanblå accent */
     --color-light-blue: #8ACFE5; /* Sekundär knapp (On-site challenges) */
     --color-red: #E3170A; /* Primär knapp (Online/Book room) & Stars */
