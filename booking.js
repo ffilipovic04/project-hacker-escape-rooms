@@ -28,7 +28,7 @@
             <select id="booking-time" name="time" required></select>
 
             <label for="booking-participants">Participants</label>
-            <select id="booking-participants" name="participants" required></select>
+            <input id="booking-participants" name="participants" type="number" required>
 
             <button type="submit">Continue</button>
         `;
@@ -38,7 +38,7 @@
     const nameInput = step2.querySelector('#booking-name');
     const emailInput = step2.querySelector('#booking-email');
     const timeSelect = step2.querySelector('#booking-time');
-    const participantsSelect = step2.querySelector('#booking-participants');
+    const participantsInput = step2.querySelector('#booking-participants');
 
     let selectedRoom;
     let pendingRequest;
@@ -138,15 +138,12 @@
 
             fillOptions(timeSelect, 'Choose a time', new Set(slots));
 
-            const participants = Array.from(
-                { length: room.max - room.min + 1 },
-                (_, index) => room.min + index
-            );
+            participantsInput.min = room.min;
+            participantsInput.max = room.max;
 
-            fillOptions(participantsSelect, 'Choose participants', participants);
             showStep(2);
             nameInput.focus();
-        } catch (error) {
+        } catch (error) {  
             if (request === pendingRequest && modal.open && date === dateInput.value) {
                 showError('Could not load available times. Please try again.');
             }
@@ -214,7 +211,7 @@
             name,
             email: emailInput.value.trim(),
             time: timeSelect.value,
-            participants: Number(participantsSelect.value)
+            participants: Number(participantsInput.value)
         };
 
         submitting = true;
