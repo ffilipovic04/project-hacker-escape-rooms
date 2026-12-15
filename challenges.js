@@ -1,11 +1,35 @@
+
 let allChallenges = [];
+
 // Vänta tills hela HTML-sidan har laddats in helt, starta sedan funktionen som heter init. 
 document.addEventListener('DOMContentLoaded', () => {
     init();
 });
 
+// D2: Visar en laddningsindikator medan challenges hämtas.
+function showLoadingIndicator() {
+    const container =
+        document.getElementById('top-challenges-container') ||
+        document.getElementById('all-challenges-container');
+
+    if (!container) return;
+
+    const loading = document.createElement('div');
+    loading.classList.add('challenge-loading');
+    loading.setAttribute('role', 'status');
+
+    loading.innerHTML = `
+        <div class="challenge-spinner" aria-hidden="true"></div>
+        <p>Loading challenges...</p>
+    `;
+
+    container.appendChild(loading);
+    return loading;
+}
+
 // Det här är startfunktionen. Den startar hämtningen av alla escape rooms från API-länken.
 async function init() {
+    const loadingIndicator = showLoadingIndicator();
     try {
         // Skickar fråga till API:et och ber om information
         const response = await fetch('https://lernia-sjj-assignments.vercel.app/api/challenges');
@@ -35,6 +59,12 @@ async function init() {
     // Ifall internet är nere visas ett felmeddelande upp
     catch(error) {
             console.error('Kunde inte hämta data från API:', error);
+    }
+    finally {
+        // D2: Tar bort laddningsindikatorn oavsett resultat.
+        if (loadingIndicator) {
+            loadingIndicator.remove();
+        }
     }
 }
 
