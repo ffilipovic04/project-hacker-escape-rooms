@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hacker Escape Rooms - Contact</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="header-container">
+        <div class="logo-area">
+            <a href="index.html">
+                <img src="Images/Esc-logo.png" alt="[ESC] Hacker Escape Rooms Logo" class="logo-img" />
+                <span class="site-title">Hacker Escape Rooms</span>
+            </a>
+        </div>
+
+        <button
+          id="open-menu-btn" class="mobile-menu-btn" aria-label="Öppna meny"
+        >
+          <img src="Images/Menu-botton.png" alt="Menyikon" />
+        </button>
+
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#">Play online</a></li>
+            <li><a href="#">Play on-site</a></li>
+            <li><a href="#">The story</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div id="mobile-overlay" class="mobile-menu-overlay">
+        <div class="mobile-menu-card">
+          <button
+            id="close-menu-btn"
+            class="close-menu-btn"
+            aria-label="Stäng meny"
+          >
+            <img src="Images/Close-menu-button.png" alt="Stäng meny" />
+          </button>
+
+          <nav class="mobile-nav">
+            <ul>
+              <li><a href="#">Play online</a></li>
+              <li><a href="#">Play on-site</a></li>
+              <li><a href="#">The story</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="contact-page">
+      <h1 class="contact-title">Contact us</h1>
+      <p class="contact-intro">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Questions about
+        a booking or a challenge? Get in touch.
+      </p>
+
+      <!-- Två kolumner: kontaktuppgifter och formulär -->
+      <div class="contact-grid">
+        <section class="contact-info">
+          <h2>Find us</h2>
+          <ul>
+            <li>
+              <strong>Address</strong><br />
+              Hackergatan 1<br />
+              123 45 Stockholm
+            </li>
+            <li>
+              <strong>Phone</strong><br />
+              <a href="tel:+46000000000">+46 00 000 00 00</a>
+            </li>
+            <li>
+              <strong>Email</strong><br />
+              <a href="mailto:info@example.com">info@example.com</a>
+            </li>
+            <li>
+              <strong>Opening hours</strong><br />
+              Mon-Fri 10-20<br />
+              Sat-Sun 12-18
+            </li>
+          </ul>
+        </section>
+
+        <section class="contact-form">
+          <h2>Send us a message</h2>
+          <!-- Formuläret skickas inte någonstans än -->
+          <form action="#">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" required />
+
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" required />
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="6" required></textarea>
+
+            <button type="submit" class="contact-submit">Send message</button>
+          </form>
+        </section>
+      </div>
+
+      <!-- Sociala medier -->
+      <section class="contact-social">
+        <h2>Follow us</h2>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </section>
+
+      <!-- Karta -->
+      <section class="contact-map">
+        <h2>How to get here</h2>
+        <iframe
+          title="Map showing our location in Stockholm"
+          src="https://www.google.com/maps?q=Stockholm&output=embed"
+          loading="lazy"
+        ></iframe>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h4 class="footer-brand-title">[Esc] Hacker Escape Rooms</h4>
+          <p>
+            Quodsi haberent magnalia inter potentiam et divitias, et non illam
+            quidem haec eo spectant haec quoque vos omnino desit illud quo solo
+            felicitatis libertatisque perficiuntur.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Site map</h4>
+          <ul>
+            <li><a href="#">The Story</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="#">Legal</a></li>
+            <li class="nav-break"><a href="#">Play online</a></li>
+            <li><a href="#">Play on-site</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow us on</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
