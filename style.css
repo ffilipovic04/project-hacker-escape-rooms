@@ -998,3 +998,40 @@ img {
     border-radius: 8px;
     font-weight: 600;
 }
+
+
+/* D2: Laddningsindikator för challenges */
+.challenge-loading {
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #021928;
+    font-weight: 600;
+    text-align: center;
+}
+
+.challenge-spinner {
+    width: 40px;
+    height: 40px;
+    box-sizing: border-box;
+    border: 5px solid #e4e9ec;
+    border-top-color: #e31735;
+    border-radius: 50%;
+    animation: challenge-spin 0.9s linear infinite;
+}
+
+@keyframes challenge-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .challenge-spinner {
+        animation: none;
+    }
+}
