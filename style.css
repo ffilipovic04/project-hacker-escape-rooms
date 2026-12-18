@@ -986,6 +986,20 @@ img {
 
 }
 
+/* D1: Felmeddelande när challenges inte kan laddas */
+.challenge-error {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    text-align: center;
+    color: #b91c1c;
+    background-color: #fef2f2;
+    border: 1px solid #b91c1c;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
 /* D2: Laddningsindikator för challenges */
 .challenge-loading {
     width: 100%;
